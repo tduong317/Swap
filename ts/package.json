@@ -1,0 +1,20 @@
+{
+  "name": "sui-ts-demo",
+  "version": "1.0.0",
+  "description": "Sui blockchain TypeScript interaction demo",
+  "main": "src/demo.ts",
+  "scripts": {
+    "build": "tsc",
+    "demo": "ts-node src/demo.ts",
+    "ptb": "ts-node src/ptb_calls.ts",
+    "publish": "ts-node src/publish.ts"
+  },
+  "dependencies": {
+    "@mysten/sui": "^1.43.0",
+    "dotenv": "^16.6.1"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.0"
+  }
+}
